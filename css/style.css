@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════
-   PRIME REALTY — Cinematic Luxury Design System
+   CASMIR SHORTLET — Cinematic Luxury Design System
    Inspired by Elyse Residence / editorial dark aesthetic
    ═══════════════════════════════════════════════════════ */
 
@@ -49,7 +49,7 @@ ul {
 .cursor-dot {
   width: 8px;
   height: 8px;
-  background: #C9A96E;
+  background: #B8A898;
   border-radius: 50%;
   position: fixed;
   top: 0;
@@ -64,7 +64,7 @@ ul {
 .cursor-ring {
   width: 40px;
   height: 40px;
-  border: 1px solid rgba(201, 169, 110, 0.5);
+  border: 1px solid rgba(184, 168, 152, 0.5);
   border-radius: 50%;
   position: fixed;
   top: 0;
@@ -79,8 +79,8 @@ ul {
 .cursor-ring.hovered {
   width: 64px;
   height: 64px;
-  background: rgba(201, 169, 110, 0.15);
-  border-color: rgba(201, 169, 110, 0.7);
+  background: rgba(184, 168, 152, 0.15);
+  border-color: rgba(184, 168, 152, 0.7);
 }
 
 .cursor-dot.hovered {
@@ -121,14 +121,14 @@ p {
   font-size: 0.72rem;
   letter-spacing: 0.25em;
   text-transform: uppercase;
-  color: #C9A96E;
+  color: #B8A898;
   margin-bottom: 24px;
 }
 
 .gold-divider {
   width: 40px;
   height: 1px;
-  background: #C9A96E;
+  background: #B8A898;
   margin: 40px 0;
 }
 
@@ -148,8 +148,8 @@ p {
 }
 
 .btn-outline:hover {
-  border-color: #C9A96E;
-  color: #C9A96E;
+  border-color: #B8A898;
+  color: #B8A898;
 }
 
 /* Scroll-to-top */
@@ -161,8 +161,8 @@ p {
   height: 48px;
   border-radius: 50%;
   background: transparent;
-  border: 1px solid rgba(201, 169, 110, 0.5);
-  color: #C9A96E;
+  border: 1px solid rgba(184, 168, 152, 0.5);
+  color: #B8A898;
   font-size: 1.1rem;
   cursor: none;
   display: flex;
@@ -182,7 +182,7 @@ p {
 }
 
 .scroll-top:hover {
-  background: rgba(201, 169, 110, 0.15);
+  background: rgba(184, 168, 152, 0.15);
 }
 
 /* ══════════════════════════════════════════════════════
@@ -230,7 +230,7 @@ p {
   font-weight: 300;
   font-size: 0.75rem;
   letter-spacing: 0.3em;
-  color: #C9A96E;
+  color: #B8A898;
 }
 
 .nav-links {
@@ -267,8 +267,8 @@ p {
 }
 
 .btn-enquire:hover {
-  border-color: #C9A96E;
-  color: #C9A96E;
+  border-color: #B8A898;
+  color: #B8A898;
 }
 
 .hamburger {
@@ -326,7 +326,7 @@ p {
 }
 
 .mobile-menu a:hover {
-  color: #C9A96E;
+  color: #B8A898;
 }
 
 .mobile-close {
@@ -393,6 +393,7 @@ p {
 }
 
 .hero-panel--center {
+  position: relative;
   width: 40%;
   height: 72vh;
   margin-top: 18vh;
@@ -400,6 +401,20 @@ p {
   transform: scale(0.92);
   opacity: 0;
   transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1) 0.3s, opacity 1s ease 0.3s;
+}
+
+.hero-panel--center::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.4) 0%,
+    rgba(0,0,0,0.6) 40%,
+    rgba(0,0,0,0.75) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
 }
 
 .hero-panel--right {
@@ -450,10 +465,13 @@ p {
   font-size: clamp(5rem, 12vw, 11rem);
   letter-spacing: -0.02em;
   line-height: 0.9;
-  color: #F5F0E8;
+  color: #FFFFFF;
   text-transform: uppercase;
   mix-blend-mode: normal;
-  text-shadow: 0 2px 40px rgba(0,0,0,0.5);
+  text-shadow:
+    0 2px 4px rgba(0,0,0,0.9),
+    0 4px 20px rgba(0,0,0,0.8),
+    0 8px 40px rgba(0,0,0,0.6);
 }
 
 .hero-bottom {
@@ -494,7 +512,7 @@ p {
 .hero-gold-line {
   width: 40px;
   height: 1px;
-  background: #C9A96E;
+  background: #B8A898;
 }
 
 .scroll-label {
@@ -520,7 +538,7 @@ p {
   left: 0;
   width: 1px;
   height: 100%;
-  background: rgba(201, 169, 110, 0.7);
+  background: rgba(184, 168, 152, 0.7);
   animation: scrollBounce 2s ease-in-out infinite;
 }
 
@@ -717,7 +735,7 @@ p {
 }
 
 .gold-italic {
-  color: #C9A96E;
+  color: #B8A898;
   font-style: italic;
 }
 
@@ -831,7 +849,7 @@ p {
 }
 
 .property-card:hover {
-  border-color: rgba(201, 169, 110, 0.3);
+  border-color: rgba(184, 168, 152, 0.3);
   transform: translateY(-8px);
 }
 
@@ -865,7 +883,7 @@ p {
   font-size: 0.7rem;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: #C9A96E;
+  color: #B8A898;
   display: block;
   margin-bottom: 10px;
 }
@@ -919,7 +937,7 @@ p {
 }
 
 .property-link:hover {
-  color: #C9A96E;
+  color: #B8A898;
 }
 
 /* ══════════════════════════════════════════════════════
@@ -943,7 +961,7 @@ p {
 .quote-line-bottom {
   width: 40px;
   height: 1px;
-  background: #C9A96E;
+  background: #B8A898;
   margin: 0 auto;
 }
 
@@ -1043,7 +1061,7 @@ p {
 }
 
 .form-field:focus-within {
-  border-color: #C9A96E;
+  border-color: #B8A898;
 }
 
 .form-field input,
@@ -1083,8 +1101,8 @@ p {
 }
 
 .btn-submit:hover {
-  border-color: #C9A96E;
-  color: #C9A96E;
+  border-color: #B8A898;
+  color: #B8A898;
 }
 
 /* ══════════════════════════════════════════════════════
@@ -1098,7 +1116,7 @@ p {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
   gap: 40px;
   align-items: start;
 }
@@ -1445,5 +1463,131 @@ p {
   .scroll-top {
     bottom: 24px;
     right: 24px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+/* ══════════════════════════════════════════════════════
+   HERO ADDITIONS — subtext & buttons
+   ══════════════════════════════════════════════════════ */
+.hero-subtext {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.9);
+  letter-spacing: 0.08em;
+  line-height: 1.85;
+  margin-top: 18px;
+  max-width: 480px;
+  text-align: center;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.9);
+}
+
+.hero-bottom-left {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-buttons .btn-outline {
+  margin-top: 0;
+  font-size: 0.72rem;
+  padding: 10px 22px;
+}
+
+.hero-buttons .btn-outline:first-child {
+  background: rgba(0, 0, 0, 0.75);
+  border-color: rgba(255, 255, 255, 0.6);
+  color: #FFFFFF;
+}
+
+.hero-buttons .btn-outline:first-child:hover {
+  background: rgba(0, 0, 0, 0.9);
+  border-color: #B8A898;
+  color: #B8A898;
+}
+
+.hero-buttons .btn-outline:last-child {
+  border: 2px solid #FFFFFF;
+  color: #FFFFFF;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.hero-buttons .btn-outline:last-child:hover {
+  background: rgba(0, 0, 0, 0.55);
+  border-color: #B8A898;
+  color: #B8A898;
+}
+
+/* ══════════════════════════════════════════════════════
+   CONTACT DETAILS
+   ══════════════════════════════════════════════════════ */
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 32px;
+}
+
+.contact-details p {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 0.8rem;
+  color: rgba(245, 240, 232, 0.4);
+  line-height: 1.6;
+}
+
+/* ══════════════════════════════════════════════════════
+   FORM SELECT
+   ══════════════════════════════════════════════════════ */
+.form-field select {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: rgba(245, 240, 232, 0.3);
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 0.9rem;
+  padding: 16px 0;
+  outline: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.form-field select option {
+  background: #1A1A1A;
+  color: #F5F0E8;
+}
+
+/* ══════════════════════════════════════════════════════
+   RESPONSIVE OVERRIDES FOR FOOTER 4-COL
+   ══════════════════════════════════════════════════════ */
+@media (max-width: 1199px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-subtext br {
+    display: none;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 10px;
   }
 }
